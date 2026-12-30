@@ -1,0 +1,30 @@
+{
+  "title":"Charis · Aplicaciones cristianas de código abierto",
+  "skip":"Saltar al contenido", "nav":"Navegación principal", "menu":"Menú", "lang":"Idioma", "home":"Inicio", "back":"Volver al inicio",
+  "projects":"Proyectos", "manifesto":"Manifiesto", "join":"Colaborar", "design":"Sistema de diseño",
+  "headline":["De gracia recibimos.", "De gracia damos."],
+  "description":"Creamos aplicaciones cristianas gratuitas y de código abierto para orar, leer la Biblia y servir a los demás.",
+  "explore":"Explorar proyectos", "read":"Leer el manifiesto",
+  "verse":"Mateo 10:8", "inspired":"Lema inspirado en",
+  "verseLink":"https://www.biblegateway.com/passage/?search=Mateo%2010%3A8&version=RVR1960",
+  "ideas":"¿Qué construimos primero?",
+  "intro":"Estas tres ideas están en estudio. Cuéntanos cuál te ayudaría en tu día a día o propón otra necesidad de tu comunidad.",
+  "projectList":[
+    {"name":"Ebenezer", "type":"Diario de oración", "copy":"Anotar por quién quieres orar y volver a esas páginas para recordar cómo ha cambiado su historia."},
+    {"name":"Manna", "type":"Memoria bíblica", "copy":"Escoger un pasaje y repasarlo a pequeños intervalos hasta poder recordarlo sin mirar la pantalla."},
+    {"name":"Emaús", "type":"Lectura en compañía", "copy":"Leer un mismo pasaje con tu grupo y llevar una pregunta a la próxima reunión."}
+  ],
+  "discuss":"Aportar una idea", "ideaSubject":"Una idea para", "ideaBody":"¿En qué momento te sería útil esta herramienta? ¿Qué te gustaría poder hacer? Usa ejemplos ficticios. Esta conversación es pública.",
+  "participate":"Colabora con Charis", "invitation":"¿Qué necesita tu comunidad?",
+  "invitationBody":"Puedes compartir una idea, revisar una traducción, diseñar una pantalla o escribir código. Aceptamos aportaciones en español e inglés.",
+  "contribute":"Cómo colaborar", "suggest":"Proponer otra idea", "public":"Las propuestas en GitHub son públicas. Evita compartir datos personales o peticiones de oración privadas.",
+  "brand":"Identidad visual", "tagline":"Todo por gracia. Todo para su gloria.",
+  "manifestoTitle":"Manifiesto de Charis", "guideTitle":"Diseñar para Charis", "guideIntro":"Una guía común para que las aplicaciones de Charis sean legibles, accesibles y fáciles de reconocer.",
+  "colors":"Colores", "palette":["Olivo","Salvia","Trigo","Marfil","Arcilla"],
+  "colorUse":"Texto olivo sobre marfil para leer. Salvia y trigo para superficies. Reserva la arcilla para ilustraciones y usa su tono oscuro para texto sobre marfil.",
+  "type":"Tipografía", "typeUse":"Fraunces para títulos. Inter para párrafos y controles. Usa un cuerpo de al menos 16 px para lectura y deja espacio entre líneas.",
+  "components":"Componentes", "componentUse":"Usa una acción principal por grupo. El texto de cada enlace indica su destino. Recorre los controles con el tabulador para ver el foco.",
+  "spacing":"Espacio y marca", "spacingUse":"Parte de una unidad de 4 px. Usa 8, 16, 24, 32, 48 y 64 px para separar elementos. Deja un diámetro del sol de margen alrededor del logotipo. Por debajo de 120 px usa el símbolo.",
+  "download":"Descargar la identidad", "source":"Código fuente", "footer":"Pie de página", "privacy":"Privacidad", "privacyText":"Esta web no usa analítica propia, cookies propias ni formularios. GitHub Pages aloja el sitio y registra direcciones IP por seguridad. Las propuestas se envían en GitHub y son públicas.",
+  "privacyLink":"Cómo funciona GitHub Pages", "privacyURL":"https://docs.github.com/es/pages/getting-started-with-github-pages/what-is-github-pages"
+}

@@ -1,0 +1,38 @@
+@font-face{font-family:Fraunces;src:url(fonts/Fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Fraunces;src:url(fonts/Fraunces-Italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/Inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+
+:root {
+  --olive:#173f34; --sage:#acb69b; --wheat:#f3e2c4; --ivory:#fbf4e6;
+  --clay:#c2562b; --rust:#a44420; --body:#314d41; --paper:#fffbf3;
+  --rule:#173f3433; --title:Fraunces,Georgia,serif; --text:Inter,Arial,sans-serif;
+  --s1:4px; --s2:8px; --s3:16px; --s4:24px; --s5:32px; --s6:48px; --s7:64px;
+  --radius:18px;
+  background:var(--ivory); color:var(--olive); font:100%/1.6 var(--text);
+  -webkit-font-smoothing:antialiased;
+}
+*, *::before, *::after {box-sizing:border-box}
+body,h1,h2,h3,p {margin:0}
+h1,h2,h3,.sample {font-family:var(--title);line-height:1.07;font-weight:465;letter-spacing:-.043em;text-wrap:balance}
+h1 {font-size:clamp(2.6rem,5.25vw,5.6rem)}
+h2,.sample {font-size:clamp(2.1rem,3.8vw,4rem)}
+h3 {font-size:2.2rem}
+p {color:var(--body);text-wrap:pretty}
+img {max-width:100%;height:auto;display:block}
+a {color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+a:hover {text-decoration-thickness:2px}
+:focus-visible {outline:3px solid var(--rust);outline-offset:5px}
+summary {cursor:pointer}
+.sr,.skip:not(:focus) {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus {position:fixed;top:12px;left:12px;background:white;padding:12px;z-index:10}
+.icon {width:1.15em;height:1.15em;vertical-align:-.18em;flex:none}
+.button,.text-link {display:inline-flex;align-items:center;justify-content:center;gap:12px;font-size:.95rem;font-weight:590;text-decoration:none;min-height:48px;line-height:1.25}
+.button {padding:16px 25px;border-radius:99px;background:var(--olive);color:var(--paper)}
+.button:hover {background:#2c5748}
+.text-link:hover {text-decoration:underline}
+.actions {display:flex;align-items:center;gap:var(--s5);flex-wrap:wrap}
+.label,.eyebrow {color:var(--rust);text-transform:uppercase;letter-spacing:.15em;font-size:.75rem;font-weight:680}
+.card {padding:var(--s5);display:flex;align-items:center;flex-direction:column;border:1px solid var(--rule);border-radius:var(--radius);background:var(--paper)}
+.card p {margin:var(--s3) 0;color:var(--body)}
+.card .label {margin-top:var(--s2)}
+.card .text-link {margin-top:auto}
