@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 152 152" role="img" aria-label="Kairós">
+  <rect width="152" height="152" rx="35" fill="#173F34"/>
+  <g transform="translate(16 16)">
+    <path fill="#F5A15B" d="M60 11 C63 30 67 34 85 37 C67 40 63 45 60 63 C57 45 53 40 35 37 C53 34 57 30 60 11 Z"/>
+    <path fill="#FCF5DF" d="M15 45 C34 46 49 53 56 65 L56 90 C44 77 30 71 15 70 Z M105 45 C86 46 71 53 64 65 L64 90 C76 77 90 71 105 70 Z"/>
+    <path fill="#EBCA8E" d="M9 77 C31 77 46 86 60 100 C74 86 89 77 111 77 L111 86 C91 86 77 93 60 109 C43 93 29 86 9 86 Z"/>
+  </g>
+</svg>

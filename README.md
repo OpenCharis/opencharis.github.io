@@ -4,7 +4,7 @@
 
 [Web](https://opencharis.github.io/) · [Manifiesto](https://opencharis.github.io/manifiesto.html) · [Sistema de diseño](https://opencharis.github.io/diseno.html) · [Colaborar](https://github.com/OpenCharis/.github/blob/main/CONTRIBUTING.md)
 
-Creamos aplicaciones cristianas gratuitas y de código abierto para orar, leer la Biblia y servir a los demás. Las tres propuestas de la portada están en estudio. [Comparte una necesidad de tu comunidad](https://github.com/OpenCharis/.github/issues/new) sin incluir información privada.
+Creamos aplicaciones cristianas gratuitas y de código abierto para orar, leer la Biblia y servir a los demás. Prueba [Kairós](https://opencharis.github.io/kairos/#/es/home), nuestro primer atlas bíblico, o visita [su repositorio](https://github.com/OpenCharis/kairos). Las otras tres propuestas están en estudio. [Comparte una necesidad de tu comunidad](https://github.com/OpenCharis/.github/issues/new) sin incluir información privada.
 
 ## Desarrollo
 
@@ -34,3 +34,5 @@ Copia [system.css](docs/assets/system.css) junto a la carpeta [fonts](docs/asset
 ## Licencias
 
 La [licencia MIT](LICENSE) cubre el código de la web y de sus componentes. La marca Charis, sus logotipos, la ilustración del olivo y los textos editoriales quedan fuera de esa licencia. Los originales gráficos están en [OpenCharis/brand](https://github.com/OpenCharis/brand). El símbolo de GitHub identifica el enlace a ese servicio. Las fuentes se distribuyen en WOFF2 con sus licencias SIL Open Font License [Fraunces](docs/assets/fonts/Fraunces-OFL.txt) e [Inter](docs/assets/fonts/Inter-OFL.txt).
+
+El símbolo y las capturas de Kairós en `docs/assets/kairos/` proceden de [Kairós](https://github.com/OpenCharis/kairos/blob/main/NOTICE.md) y conservan sus condiciones de uso. Al publicar otra versión actualiza el enlace al APK en `src/build.mjs` y su prueba.

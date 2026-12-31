@@ -19,6 +19,13 @@ for (const file of pages) {
     if(id) assert(read(target,'utf8').includes('id="'+id+'"'),file+' → #'+id)
   }
   if(file.endsWith('index.html')) {
+    assert(page.includes('https://opencharis.github.io/kairos/#/'+lang+'/home'))
+    assert(page.includes('OpenCharis/kairos/releases/download/v1.4.0-beta.1/Kairos-1.4.0-beta.1.apk'))
+    assert(page.includes('OpenCharis/kairos/blob/main/PLATFORMS'+(lang==='es'?'':'.en')+'.md'))
+    for(const asset of ['journey','phone']){
+      assert(page.includes('kairos/'+asset+'-'+lang+'.webp" alt="'))
+      assert(!page.includes('kairos/'+asset+'-'+lang+'.webp" alt=""'))
+    }
     assert.equal(page.match(/<article class="card">/g)?.length,3)
     assert.equal(page.match(/issues\/new\?title=/g)?.length,3)
   }

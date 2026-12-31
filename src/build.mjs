@@ -60,12 +60,34 @@ function page(lang, key) {
     return `<article class="card">${drawing(i)}<h3>${name}</h3><div class="label">${type}</div>
     <p>${copy}</p><a class="text-link" href="${escape(url)}">${t.discuss}<span class="sr"> · ${name}</span> ${icon('up')}</a></article>`
   }).join('\n')
+  const app = 'https://opencharis.github.io/kairos/#/'+lang+'/home'
+  const repo = org+'/kairos'
+  const apk = repo+'/releases/download/v1.4.0-beta.1/Kairos-1.4.0-beta.1.apk'
+  const docs = name=>repo+'/blob/main/'+name+(es?'':'.en')+'.md'
+  const k = t.kairos
+  const featured = `<section class="launch" id="projects" aria-labelledby="kairos">
+    <div class="wrap feature">
+      <div class="feature-copy">
+        <p class="label">${k.category}</p>
+        <h2 id="kairos"><img width="66" height="66" src="${assets}kairos/kairos.svg" alt="">Kairós</h2>
+        <h3>${k.headline}</h3>
+        <p>${k.body}</p><p>${k.features}</p>
+        <div class="actions">${button(app,k.open)}${button(apk,k.android,'down','text-link')}</div>
+        <div class="feature-links"><a href="${docs('PLATFORMS')}">${k.install}</a><a href="${es?repo:docs('README')}">${k.source}</a></div>
+      </div>
+      <div class="screens">
+        <img loading="lazy" decoding="async" width="540" height="1171" src="${assets}kairos/journey-${lang}.webp" alt="${escape(k.altMap)}">
+        <img loading="lazy" decoding="async" width="540" height="1171" src="${assets}kairos/phone-${lang}.webp" alt="${escape(k.altHome)}">
+      </div>
+    </div>
+    </section>`
   const landing = `<main id="main">
     <section class="hero"><div class="wrap intro">
     <h1>${t.headline[0]}<br><em>${t.headline[1]}</em></h1>
     <p>${t.description}</p>${actions}</div>
     <a class="verse" href="${escape(t.verseLink)}"><span class="sr">${t.inspired} </span>${t.verse}</a></section>
-    <section class="wrap projects" id="projects">
+    ${featured}
+    <section class="wrap projects" id="ideas">
     <div class="eyebrow">${t.projects}</div><h2>${t.ideas}</h2><p class="lead">${t.intro}</p>
     <div class="grid">${cards}</div><p class="note">${t.public}</p></section>
     <section id="join" class="join"><div class="wrap"><img width="58" height="58" alt="" src="${assets}brand/simbolo.svg">
