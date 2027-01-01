@@ -10,16 +10,17 @@ export function icon(name) {
   return `<svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icons[name]}</svg>`
 }
 
-const book = `<path d="M60 92Q46 79 15 79V30Q47 27 60 41Q73 27 105 30V79Q74 79 60 92ZM60 41V92"/>
-<path d="M15 37H8V87Q37 84 54 94H66Q79 85 112 87V37H105M85 31V61L92 55L98 59V30"/>
-<path stroke-width="1.5" d="M24 43Q38 42 51 49M24 51Q38 50 51 57M24 59Q38 58 51 65M24 67Q38 66 44 69M70 73Q80 68 96 67M70 65L78 62M70 57L78 54M70 49L78 46"/>`
+const wall = `<path d="M22 94V47H32V54H42V47H52V54H62V47H72L68 58L75 68L69 78L77 94ZM15 94H107"/>
+<path stroke-width="1.5" d="M22 64H72M22 74H71M22 84H72M36 64V74M54 64V74M29 74V84M46 74V84M62 74V84M38 84V94M56 84V94M30 54V64M47 54V64M63 54V64"/>
+<path d="M42 47V20L60 26L42 33M83 58L95 55L98 66L86 69ZM85 80H100V94H85Z"/>
+<path stroke-width="1.4" d="M84 46Q90 43 95 46M104 70L108 76"/>`
 const grain = `<path d="M47 104Q65 67 62 30M52 93Q31 75 28 55Q52 72 52 93ZM58 87Q72 64 95 58Q80 76 58 87Z"/>
 <path d="M62 36Q52 25 64 11Q72 26 62 36Z"/>
 ${[0,1,2].map(n=>`<g transform="translate(${-n*n} ${n*14})"><path d="M62 48Q45 44 44 24Q61 31 62 48ZM62 48Q78 44 81 25Q65 29 62 48Z"/></g>`).join('')}`
 export function drawing(i) {
   return `<svg class="drawing" viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
   <circle fill="currentColor" opacity=".08" stroke="none" cx="60" cy="60" r="49"/>
-  ${[grain,book][i]}
+  ${[grain,wall][i]}
   <path fill="currentColor" stroke="none" d="M29 12Q30 21 37 22Q30 23 29 32Q28 23 21 22Q28 21 29 12M93 8Q94 14 99 15Q94 16 93 22Q92 16 87 15Q92 14 93 8"/>
   </svg>`
 }

@@ -13,9 +13,9 @@
 }
 *, *::before, *::after {box-sizing:border-box}
 body,h1,h2,h3,p {margin:0}
-h1,h2,h3,.sample {font-family:var(--title);line-height:1.07;font-weight:465;letter-spacing:-.043em;text-wrap:balance}
+h1,h2,h3 {font-family:var(--title);line-height:1.07;font-weight:465;letter-spacing:-.043em;text-wrap:balance}
 h1 {font-size:clamp(2.6rem,5.25vw,5.6rem)}
-h2,.sample {font-size:clamp(2.1rem,3.8vw,4rem)}
+h2 {font-size:clamp(2.1rem,3.8vw,4rem)}
 h3 {font-size:2.2rem}
 p {color:var(--body);text-wrap:pretty}
 img {max-width:100%;height:auto;display:block}

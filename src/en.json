@@ -1,7 +1,7 @@
 {
   "title":"Charis · Open-source Christian apps",
   "skip":"Skip to content", "nav":"Main navigation", "menu":"Menu", "lang":"Language", "home":"Home", "back":"Back to home",
-  "projects":"Projects", "manifesto":"Manifesto", "join":"Get involved", "design":"Design system",
+  "projects":"Projects", "manifesto":"Manifesto", "join":"Get involved",
   "headline":["Freely we have received.", "Freely we give."],
   "description":"We build free, open-source Christian apps to help people pray, read the Bible and serve others.",
   "explore":"See the apps", "read":"Read the manifesto",
@@ -36,19 +36,13 @@
   "intro":"We’re exploring two ideas. Tell us which would help you in your daily life or suggest another need in your community.",
   "projectList":[
     {"name":"Manna", "type":"Scripture memory", "copy":"Choose a passage and review it at short intervals until you can recall it without looking at your screen."},
-    {"name":"Emaús", "type":"Reading together", "copy":"Read the same passage with your group and bring a question to your next gathering."}
+    {"name":"Jericho", "type":"Game for churches", "copy":"Play in teams with the young people at church and discover Bible stories through clues and challenges."}
   ],
   "discuss":"Share an idea", "ideaSubject":"An idea for", "ideaBody":"When would this tool be useful to you? What would you like to do with it? Use fictional examples. This discussion is public.",
   "participate":"Join Charis", "invitation":"What does your community need?",
   "invitationBody":"Share an idea, review a translation, design a screen or write code. We welcome contributions in Spanish and English.",
   "contribute":"How to contribute", "suggest":"Suggest another idea", "public":"GitHub suggestions are public. Please leave out personal details and private prayer requests.",
   "brand":"Visual identity", "tagline":"All by grace. All for His glory.",
-  "manifestoTitle":"The Charis Manifesto", "guideTitle":"Designing for Charis", "guideIntro":"A shared guide to making Charis apps readable, accessible and easy to recognize.",
-  "colors":"Colors", "palette":["Olive","Sage","Wheat","Ivory","Clay"],
-  "colorUse":"Use olive text on ivory for reading. Use sage and wheat for surfaces. Reserve clay for illustrations and use its darker shade for text on ivory.",
-  "type":"Typography", "typeUse":"Use Fraunces for headings and Inter for paragraphs and controls. Set body text at 16 px or larger and leave space between lines.",
-  "components":"Components", "componentUse":"Give each group one primary action. Link text should describe the destination. Tab through the controls to see the focus indicator.",
-  "spacing":"Spacing and brand", "spacingUse":"Start with a 4 px unit. Use 8, 16, 24, 32, 48 and 64 px for spacing. Leave a sun’s diameter of clear space around the logo. Below 120 px, use the symbol.",
-  "download":"Download brand assets", "source":"Source code", "footer":"Footer", "privacy":"Privacy", "privacyText":"This site has no first-party analytics, cookies or forms. GitHub Pages hosts the site and logs IP addresses for security. Suggestions are submitted on GitHub and are public.",
+  "manifestoTitle":"The Charis Manifesto", "source":"Source code", "footer":"Footer", "privacy":"Privacy", "privacyText":"This site has no first-party analytics, cookies or forms. GitHub Pages hosts the site and logs IP addresses for security. Suggestions are submitted on GitHub and are public.",
   "privacyLink":"How GitHub Pages works", "privacyURL":"https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages"
 }

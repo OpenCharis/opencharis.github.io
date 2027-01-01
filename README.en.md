@@ -2,7 +2,7 @@
 
 # Charis
 
-[Website](https://opencharis.github.io/en/) · [Manifesto](https://opencharis.github.io/en/manifesto.html) · [Design system](https://opencharis.github.io/en/design.html) · [Contribute](https://github.com/OpenCharis/.github/blob/main/CONTRIBUTING.md#english)
+[Website](https://opencharis.github.io/en/) · [Manifesto](https://opencharis.github.io/en/manifesto.html) · [Contribute](https://github.com/OpenCharis/.github/blob/main/CONTRIBUTING.md#english)
 
 We build free, open-source Christian apps to help people pray, read the Bible and serve others. Two are ready to try in beta: [Kairós](https://opencharis.github.io/kairos/#/en/home), a Bible atlas ([source](https://github.com/OpenCharis/kairos/blob/main/README.en.md)), and [Ebenezer](https://opencharis.github.io/ebenezer/#/en), a prayer journal ([source](https://github.com/OpenCharis/ebenezer/blob/main/README.en.md)). Two more proposals are under consideration. [Share a need in your community](https://github.com/OpenCharis/.github/issues/new) without including private information.
 
@@ -26,10 +26,6 @@ The command runs `src/build.mjs`, compares the structure of both translations an
 2. Avoid collecting unnecessary data. This site sets no cookies and runs no trackers or forms of its own. Suggestions are public on GitHub. [GitHub Pages logs IP addresses for security](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages).
 3. Design for keyboards, screen readers and slow connections. Include Spanish and English from the start. Check the rights for the specific edition before including biblical text. Here, we link to the passages.
 4. Document how to test each project, what data it handles and which license covers each part. Future apps will choose their licenses in their own repositories.
-
-## Reusing the design system
-
-Copy [system.css](docs/assets/system.css) alongside the [fonts](docs/assets/fonts/) folder and its licenses. The stylesheet defines global defaults, colors, typography, spacing, focus states and components such as `.button`, `.text-link`, `.actions` and `.card`. See the [visual guide](https://opencharis.github.io/en/design.html) for examples. Brand assets are managed separately.
 
 ## Licensing
 

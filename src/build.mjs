@@ -6,8 +6,8 @@ const org = 'https://github.com/OpenCharis'
 const ideas = org + '/.github/issues/new'
 const source = org + '/opencharis.github.io'
 const paths = {
-  es: {home:'index.html', manifesto:'manifiesto.html', design:'diseno.html'},
-  en: {home:'en/index.html', manifesto:'en/manifesto.html', design:'en/design.html'}
+  es: {home:'index.html', manifesto:'manifiesto.html'},
+  en: {home:'en/index.html', manifesto:'en/manifesto.html'}
 }
 const languages = Object.keys(paths)
 const texts = Object.fromEntries(languages.map(lang=>[lang,JSON.parse(read('src/'+lang+'.json','utf8'))]))
@@ -103,14 +103,7 @@ function page(lang, key) {
     <div class="eyebrow">${t.participate}</div><h2>${t.invitation}</h2><p class="lead">${t.invitationBody}</p>
     <div class="actions">${button(guide,t.contribute)}${button(ideas,t.suggest,'up','text-link')}</div></div></section>
     </main>`
-  const design = `<h1>${t.guideTitle}</h1><p>${t.guideIntro}</p>
-    <h2>${t.colors}</h2><div class="palette">${['#173F34','#ACB69B','#F3E2C4','#FBF4E6','#C2562B'].map((hex,i)=>`<div><div style="background:${hex}"></div>${t.palette[i]}<br><code>${hex}</code></div>`).join('')}</div>
-    <p>${t.colorUse}</p><h2>${t.type}</h2><p>${t.typeUse}</p>
-    <div class="sample">Fraunces <em>${es?"Cursiva":"Italic"}</em></div><p>Inter · Aa Bb Ññ ¿? ¡! 123</p>
-    <h2>${t.components}</h2><p>${t.componentUse}</p>${actions}
-    <h2>${t.spacing}</h2><p>${t.spacingUse}</p><img src="${assets}brand/charis.svg" alt="Charis" width="200" height="50">
-    <p>${button(org+'/brand/archive/refs/heads/main.zip',t.download,'down','text-link')}</p>`
-  const content = home?landing:`<main id="main" class="reading">${key==='manifesto'?manifesto(lang):design}
+  const content = home?landing:`<main id="main" class="reading">${manifesto(lang)}
     <hr>${button(link('home'),t.back,'right','text-link')}</main>`
   return `<!doctype html>
 <html lang="${lang}"><head>
@@ -126,7 +119,7 @@ ${languages.map(l=>`<link rel="alternate" hreflang="${l}" href="${link(key,l)}">
 ${header}
 ${content}
 <footer><div class="wrap"><div class="closing"><a class="logo" href="${link('home')}"><img src="${assets}brand/charis-inverso.svg" alt="Charis" width="136" height="34"></a><em>${t.tagline}</em></div>
-<nav aria-label="${t.footer}"><a href="${link('manifesto')}">${t.manifesto}</a><a href="${link('design')}">${t.design}</a><a href="${brand}">${t.brand}</a><a href="${source}">${t.source} ${icon('up')}</a></nav>
+<nav aria-label="${t.footer}"><a href="${link('manifesto')}">${t.manifesto}</a><a href="${brand}">${t.brand}</a><a href="${source}">${t.source} ${icon('up')}</a></nav>
 <details><summary>${t.privacy}</summary><p>${t.privacyText} <a href="${t.privacyURL}">${t.privacyLink}</a></p></details></div></footer>
 </body></html>\n`
 }

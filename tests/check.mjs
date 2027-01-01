@@ -3,7 +3,7 @@ import {resolve,dirname} from 'node:path'
 import assert from 'node:assert/strict'
 import '../src/build.mjs'
 
-const pages=['index.html','manifiesto.html','diseno.html','en/index.html','en/manifesto.html','en/design.html']
+const pages=['index.html','manifiesto.html','en/index.html','en/manifesto.html']
 for (const file of pages) {
   const page=read('docs/'+file,'utf8')
   const lang=file.startsWith('en/')?'en':'es'
@@ -39,4 +39,4 @@ for(const sheet of ['site','system']){
   const css=read('docs/assets/'+sheet+'.css','utf8')
   for(const [,asset] of css.matchAll(/url\(([^)]+)\)/g)) assert(existsSync('docs/assets/'+asset),asset)
 }
-console.log('6 pages · ES + EN · internal links, fragments and assets OK')
+console.log('4 pages · ES + EN · internal links, fragments and assets OK')

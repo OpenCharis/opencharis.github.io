@@ -2,7 +2,7 @@
 
 # Charis
 
-[Web](https://opencharis.github.io/) · [Manifiesto](https://opencharis.github.io/manifiesto.html) · [Sistema de diseño](https://opencharis.github.io/diseno.html) · [Colaborar](https://github.com/OpenCharis/.github/blob/main/CONTRIBUTING.md)
+[Web](https://opencharis.github.io/) · [Manifiesto](https://opencharis.github.io/manifiesto.html) · [Colaborar](https://github.com/OpenCharis/.github/blob/main/CONTRIBUTING.md)
 
 Creamos aplicaciones cristianas gratuitas y de código abierto para orar, leer la Biblia y servir a los demás. Ya puedes probar dos en beta: [Kairós](https://opencharis.github.io/kairos/#/es/home), un atlas bíblico ([código](https://github.com/OpenCharis/kairos)), y [Ebenezer](https://opencharis.github.io/ebenezer/#/es), un diario de oración ([código](https://github.com/OpenCharis/ebenezer)). Otras dos propuestas están en estudio. [Comparte una necesidad de tu comunidad](https://github.com/OpenCharis/.github/issues/new) sin incluir información privada.
 
@@ -26,10 +26,6 @@ El comando ejecuta `src/build.mjs`, compara la estructura de ambas traducciones 
 2. Evita recoger datos innecesarios. Esta web no instala cookies, rastreadores ni formularios propios. Las sugerencias se publican en GitHub. [GitHub Pages registra direcciones IP por seguridad](https://docs.github.com/es/pages/getting-started-with-github-pages/what-is-github-pages).
 3. Diseña para teclado, lectores de pantalla y conexiones lentas. Incluye español e inglés desde el inicio. Antes de incorporar un texto bíblico verifica el permiso de su edición. Aquí enlazamos las referencias.
 4. Documenta cómo probar cada proyecto, qué datos maneja y qué licencia cubre cada parte. La elección de licencia para futuras aplicaciones se hará en su propio repositorio.
-
-## Reutilizar el sistema de diseño
-
-Copia [system.css](docs/assets/system.css) junto a la carpeta [fonts](docs/assets/fonts/) con sus licencias. La hoja define estilos base globales, colores, tipografía, espaciado, foco y componentes como `.button`, `.text-link`, `.actions` y `.card`. Usa [la guía visual](https://opencharis.github.io/diseno.html) como ejemplo. Los símbolos de marca se gestionan por separado.
 
 ## Licencias
 
