@@ -26,8 +26,13 @@ for (const file of pages) {
       assert(page.includes('kairos/'+asset+'-'+lang+'.webp" alt="'))
       assert(!page.includes('kairos/'+asset+'-'+lang+'.webp" alt=""'))
     }
-    assert.equal(page.match(/<article class="card">/g)?.length,3)
-    assert.equal(page.match(/issues\/new\?title=/g)?.length,3)
+    assert(page.includes('https://opencharis.github.io/ebenezer/#/'+lang+'"'))
+    assert(page.includes('https://opencharis.github.io/ebenezer/'+(lang==='es'?'privacidad':'privacy')+'.html'))
+    assert(page.includes('OpenCharis/ebenezer'+(lang==='es'?'"':'/blob/main/README.en.md"')))
+    assert(page.includes('OpenCharis/ebenezer/releases/download/v0.3.4/Ebenezer-0.3.4.apk'))
+    for(const asset of ['today','memories']) assert(new RegExp('ebenezer/'+asset+'-'+lang+'\\.webp" alt="[^"]').test(page))
+    assert.equal(page.match(/<article class="card">/g)?.length,2)
+    assert.equal(page.match(/issues\/new\?title=/g)?.length,2)
   }
 }
 for(const sheet of ['site','system']){

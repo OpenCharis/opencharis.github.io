@@ -4,7 +4,7 @@
   "projects":"Proyectos", "manifesto":"Manifiesto", "join":"Colaborar", "design":"Sistema de diseño",
   "headline":["De gracia recibimos.", "De gracia damos."],
   "description":"Creamos aplicaciones cristianas gratuitas y de código abierto para orar, leer la Biblia y servir a los demás.",
-  "explore":"Descubrir Kairós", "read":"Leer el manifiesto",
+  "explore":"Ver las aplicaciones", "read":"Leer el manifiesto",
   "verse":"Mateo 10:8", "inspired":"Lema inspirado en",
   "verseLink":"https://www.biblegateway.com/passage/?search=Mateo%2010%3A8&version=RVR1960",
   "kairos":{
@@ -19,10 +19,22 @@
     "altHome": "Portada de Kairós con el viaje Tras los pasos de Jesús y la lectura del día.",
     "altMap": "Mapa de la ruta desde Belén hasta Cafarnaúm, con la primera lectura."
   },
+  "ebenezer":{
+    "category": "Diario de oración · Beta pública",
+    "headline": "Ora por los tuyos y recuérdalo.",
+    "body": "Tres personas al día, una línea si quieres y, meses después, lo que escribiste junto a lo último que sabes.",
+    "features": "Gratis y sin cuenta. Tus notas se quedan en tu dispositivo.",
+    "open": "Abrir Ebenezer",
+    "android": "Descargar APK",
+    "install": "Cómo instalar en iPhone y Android",
+    "privacy": "Privacidad",
+    "source": "Código en GitHub",
+    "altToday": "Pantalla «Hoy» de Ebenezer con la pregunta «¿Por quién oras hoy?» y tres tarjetas de color.",
+    "altMemories": "«Recuerdos» con una nota de hace meses y la última de la misma persona."
+  },
   "ideas":"¿Qué construimos después?",
-  "intro":"Estas tres ideas están en estudio. Cuéntanos cuál te ayudaría en tu día a día o propón otra necesidad de tu comunidad.",
+  "intro":"Estas dos ideas están en estudio. Cuéntanos cuál te ayudaría en tu día a día o propón otra necesidad de tu comunidad.",
   "projectList":[
-    {"name":"Ebenezer", "type":"Diario de oración", "copy":"Anotar por quién quieres orar y volver a esas páginas para recordar cómo ha cambiado su historia."},
     {"name":"Manna", "type":"Memoria bíblica", "copy":"Escoger un pasaje y repasarlo a pequeños intervalos hasta poder recordarlo sin mirar la pantalla."},
     {"name":"Emaús", "type":"Lectura en compañía", "copy":"Leer un mismo pasaje con tu grupo y llevar una pregunta a la próxima reunión."}
   ],

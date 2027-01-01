@@ -10,10 +10,6 @@ export function icon(name) {
   return `<svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icons[name]}</svg>`
 }
 
-const cairn = `<path d="M20 88Q18 76 35 71Q85 63 100 80Q110 94 87 95L32 95Q21 95 20 88Z
-M29 61Q33 49 67 48Q94 47 93 58Q90 68 64 68Q22 73 29 61Z
-M43 40Q44 31 68 29Q81 29 78 38Q75 46 52 46Q41 46 43 40Z"/>
-<path stroke-width="1.4" d="M29 85q4-7 17-8m-14 11 6-4m-1 6 5-4m-2-26 13-6m-9 9 10-5m-2-19 10-5M9 96h101M36 102h45"/>`
 const book = `<path d="M60 92Q46 79 15 79V30Q47 27 60 41Q73 27 105 30V79Q74 79 60 92ZM60 41V92"/>
 <path d="M15 37H8V87Q37 84 54 94H66Q79 85 112 87V37H105M85 31V61L92 55L98 59V30"/>
 <path stroke-width="1.5" d="M24 43Q38 42 51 49M24 51Q38 50 51 57M24 59Q38 58 51 65M24 67Q38 66 44 69M70 73Q80 68 96 67M70 65L78 62M70 57L78 54M70 49L78 46"/>`
@@ -23,7 +19,7 @@ ${[0,1,2].map(n=>`<g transform="translate(${-n*n} ${n*14})"><path d="M62 48Q45 4
 export function drawing(i) {
   return `<svg class="drawing" viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
   <circle fill="currentColor" opacity=".08" stroke="none" cx="60" cy="60" r="49"/>
-  ${[cairn,grain,book][i]}
+  ${[grain,book][i]}
   <path fill="currentColor" stroke="none" d="M29 12Q30 21 37 22Q30 23 29 32Q28 23 21 22Q28 21 29 12M93 8Q94 14 99 15Q94 16 93 22Q92 16 87 15Q92 14 93 8"/>
   </svg>`
 }

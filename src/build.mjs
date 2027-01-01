@@ -60,27 +60,36 @@ function page(lang, key) {
     return `<article class="card">${drawing(i)}<h3>${name}</h3><div class="label">${type}</div>
     <p>${copy}</p><a class="text-link" href="${escape(url)}">${t.discuss}<span class="sr"> · ${name}</span> ${icon('up')}</a></article>`
   }).join('\n')
-  const app = 'https://opencharis.github.io/kairos/#/'+lang+'/home'
-  const repo = org+'/kairos'
-  const apk = repo+'/releases/download/v1.4.0-beta.1/Kairos-1.4.0-beta.1.apk'
-  const docs = name=>repo+'/blob/main/'+name+(es?'':'.en')+'.md'
-  const k = t.kairos
-  const featured = `<section class="launch" id="projects" aria-labelledby="kairos">
+  const repo = name=>org+'/'+name
+  const doc = (name,file)=>repo(name)+'/blob/main/'+file+(es?'':'.en')+'.md'
+  const readme = name=>es?repo(name):doc(name,'README')
+  const k = t.kairos, e = t.ebenezer
+  const apk = {kairos:repo('kairos')+'/releases/download/v1.4.0-beta.1/Kairos-1.4.0-beta.1.apk', ebenezer:repo('ebenezer')+'/releases/download/v0.3.4/Ebenezer-0.3.4.apk'}
+  const feature = ({id,name,text,actions,links,screens})=>`<section class="launch ${id}" aria-labelledby="${id}">
     <div class="wrap feature">
       <div class="feature-copy">
-        <p class="label">${k.category}</p>
-        <h2 id="kairos"><img width="66" height="66" src="${assets}kairos/kairos.svg" alt="">Kairós</h2>
-        <h3>${k.headline}</h3>
-        <p>${k.body}</p><p>${k.features}</p>
-        <div class="actions">${button(app,k.open)}${button(apk,k.android,'down','text-link')}</div>
-        <div class="feature-links"><a href="${docs('PLATFORMS')}">${k.install}</a><a href="${es?repo:docs('README')}">${k.source}</a></div>
+        <p class="label">${text.category}</p>
+        <h2 id="${id}"><img width="66" height="66" src="${assets}${id}/${id}.svg" alt="">${name}</h2>
+        <h3>${text.headline}</h3>
+        <p>${text.body}</p><p>${text.features}</p>
+        <div class="actions">${actions}</div>
+        <div class="feature-links">${links.map(([url,label])=>`<a href="${url}">${label}</a>`).join('')}</div>
       </div>
       <div class="screens">
-        <img loading="lazy" decoding="async" width="540" height="1171" src="${assets}kairos/journey-${lang}.webp" alt="${escape(k.altMap)}">
-        <img loading="lazy" decoding="async" width="540" height="1171" src="${assets}kairos/phone-${lang}.webp" alt="${escape(k.altHome)}">
+        ${screens.map(([file,height,alt])=>`<img loading="lazy" decoding="async" width="540" height="${height}" src="${assets}${id}/${file}-${lang}.webp" alt="${escape(alt)}">`).join('\n        ')}
       </div>
     </div>
     </section>`
+  const featured = '<div id="projects">'+[
+    feature({id:'kairos',name:'Kairós',text:k,
+      actions:button('https://opencharis.github.io/kairos/#/'+lang+'/home',k.open)+button(apk.kairos,k.android,'down','text-link'),
+      links:[[doc('kairos','PLATFORMS'),k.install],[readme('kairos'),k.source]],
+      screens:[['journey',1171,k.altMap],['phone',1171,k.altHome]]}),
+    feature({id:'ebenezer',name:'Ebenezer',text:e,
+      actions:button('https://opencharis.github.io/ebenezer/#/'+lang,e.open)+button(apk.ebenezer,e.android,'down','text-link'),
+      links:[[readme('ebenezer')+(es?'#instalar':'#install'),e.install],['https://opencharis.github.io/ebenezer/'+(es?'privacidad':'privacy')+'.html',e.privacy],[readme('ebenezer'),e.source]],
+      screens:[['memories',1080,e.altMemories],['today',1080,e.altToday]]})
+  ].join('\n')+'</div>'
   const landing = `<main id="main">
     <section class="hero"><div class="wrap intro">
     <h1>${t.headline[0]}<br><em>${t.headline[1]}</em></h1>

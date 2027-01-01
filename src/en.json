@@ -4,7 +4,7 @@
   "projects":"Projects", "manifesto":"Manifesto", "join":"Get involved", "design":"Design system",
   "headline":["Freely we have received.", "Freely we give."],
   "description":"We build free, open-source Christian apps to help people pray, read the Bible and serve others.",
-  "explore":"Discover Kairós", "read":"Read the manifesto",
+  "explore":"See the apps", "read":"Read the manifesto",
   "verse":"Matthew 10:8", "inspired":"Motto inspired by",
   "verseLink":"https://www.biblegateway.com/passage/?search=Matthew%2010%3A8&version=KJV",
   "kairos":{
@@ -19,10 +19,22 @@
     "altHome": "Kairós home with the In the footsteps of Jesus journey and today’s reading.",
     "altMap": "Map of the route from Bethlehem to Capernaum with the first reading."
   },
+  "ebenezer":{
+    "category": "Prayer journal · Public beta",
+    "headline": "Pray for your people and remember.",
+    "body": "Three people a day, a line if you like and, months later, what you wrote next to the latest you know.",
+    "features": "Free, with no account. Your notes stay on your device.",
+    "open": "Open Ebenezer",
+    "android": "Download APK",
+    "install": "How to install on iPhone and Android",
+    "privacy": "Privacy",
+    "source": "Source on GitHub",
+    "altToday": "Ebenezer’s “Today” screen with the question “Who are you praying for today?” and three colored cards.",
+    "altMemories": "“Memories” with a note from months ago and the latest one about the same person."
+  },
   "ideas":"What should we build next?",
-  "intro":"We’re exploring three ideas. Tell us which would help you in your daily life or suggest another need in your community.",
+  "intro":"We’re exploring two ideas. Tell us which would help you in your daily life or suggest another need in your community.",
   "projectList":[
-    {"name":"Ebenezer", "type":"Prayer journal", "copy":"Write down who you want to pray for and revisit those pages to remember how their story has changed."},
     {"name":"Manna", "type":"Scripture memory", "copy":"Choose a passage and review it at short intervals until you can recall it without looking at your screen."},
     {"name":"Emaús", "type":"Reading together", "copy":"Read the same passage with your group and bring a question to your next gathering."}
   ],

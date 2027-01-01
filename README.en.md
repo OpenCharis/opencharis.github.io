@@ -4,7 +4,7 @@
 
 [Website](https://opencharis.github.io/en/) · [Manifesto](https://opencharis.github.io/en/manifesto.html) · [Design system](https://opencharis.github.io/en/design.html) · [Contribute](https://github.com/OpenCharis/.github/blob/main/CONTRIBUTING.md#english)
 
-We build free, open-source Christian apps to help people pray, read the Bible and serve others. Try [Kairós](https://opencharis.github.io/kairos/#/en/home), our first Bible atlas, or visit [its repository](https://github.com/OpenCharis/kairos/blob/main/README.en.md). The other three proposals are under consideration. [Share a need in your community](https://github.com/OpenCharis/.github/issues/new) without including private information.
+We build free, open-source Christian apps to help people pray, read the Bible and serve others. Two are ready to try in beta: [Kairós](https://opencharis.github.io/kairos/#/en/home), a Bible atlas ([source](https://github.com/OpenCharis/kairos/blob/main/README.en.md)), and [Ebenezer](https://opencharis.github.io/ebenezer/#/en), a prayer journal ([source](https://github.com/OpenCharis/ebenezer/blob/main/README.en.md)). Two more proposals are under consideration. [Share a need in your community](https://github.com/OpenCharis/.github/issues/new) without including private information.
 
 ## Development
 
@@ -35,4 +35,4 @@ Copy [system.css](docs/assets/system.css) alongside the [fonts](docs/assets/font
 
 The [MIT license](LICENSE) covers the website and component code. The Charis brand, its logos, olive tree illustration and editorial content are outside that license. The original artwork lives in [OpenCharis/brand](https://github.com/OpenCharis/brand/blob/main/README.en.md). The GitHub symbol identifies the link to that service. The WOFF2 fonts are distributed under their SIL Open Font Licenses for [Fraunces](docs/assets/fonts/Fraunces-OFL.txt) and [Inter](docs/assets/fonts/Inter-OFL.txt).
 
-The Kairós symbol and screenshots in `docs/assets/kairos/` come from [Kairós](https://github.com/OpenCharis/kairos/blob/main/NOTICE.en.md) and retain their original terms. When releasing a new version, update the APK link in `src/build.mjs` and its test.
+The symbols and screenshots in `docs/assets/kairos/` and `docs/assets/ebenezer/` come from [Kairós](https://github.com/OpenCharis/kairos/blob/main/NOTICE.en.md) and [Ebenezer](https://github.com/OpenCharis/ebenezer/blob/main/NOTICE.en.md) and retain their original terms. When releasing a new version of an app, update the APK link in `src/build.mjs` and its test.
